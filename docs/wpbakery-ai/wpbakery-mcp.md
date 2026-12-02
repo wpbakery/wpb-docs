@@ -94,6 +94,8 @@ The plugin's activity screen records MCP tool calls made on your website. You ca
 
 Review generated custom elements separately in Custom elements.
 
+<iframe style={{maxWidth: '800px', width: '100%'}} height="450" src="https://www.youtube.com/embed/xV10BrKBoh0" title="WPBakery MCP" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
 ## Frequently asked questions
 
 ### What is MCP?
