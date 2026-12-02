@@ -96,6 +96,12 @@ Review generated custom elements separately in Custom elements.
 
 ## Frequently asked questions
 
+### What is MCP?
+
+**MCP (Model Context Protocol)** is an open standard and open-source technology that allows AI assistants, like ChatGPT and Claude, to connect with other applications or websites to perform tasks for you. It is often compared to a “USB-C port for AI” because USB-C provides a standard connection between devices, while MCP provides a standard connection between AI tools and other software.
+
+WPBakery MCP allows you to connect your website to the AI of your choice and use natural-language instructions to create or edit content, including creating new content elements.
+
 ### Is WPBakery MCP the same as the built-in [AI Assistant](/docs/wpbakery-ai/wpbakery-ai-assistant) features?
 
 No. WPBakery MCP connects an external AI client to your website so it can perform supported editing actions. It requires the separate WPBakery AI plugin and its own authorized connection.
