@@ -200,6 +200,7 @@ function your_custom_function($value, $additional_params) {
 | [`vc_wpbakery_shortcode_get_column_controls_modular_template`](/devs/hooks/filters/vc_wpbakery_shortcode_get_column_controls_modular_template) | Filters the template file path used for rendering modular column controls in the backend editor. |
 | [`vc_wpbakery_shortcode_get_controls_list`](/devs/hooks/filters/vc_wpbakery_shortcode_get_controls_list) | Filters the list of control actions available for a shortcode element in the backend editor (e.g., edit, clone, copy, delete). |
 | [`vc_wpbakeryshortcode_single_param_html_holder_value`](/devs/hooks/filters/vc_wpbakeryshortcode_single_param_html_holder_value) | Filters the parameter value used when rendering a single param HTML holder in the backend editor. |
+| [`wpb_advanced_section_elements`](/devs/hooks/filters/wpb_advanced_section_elements) | Filters the list of element shortcode tags that receive an Advanced settings section in the element editor. |
 | [`wpb_ai_content_type_list`](/devs/hooks/filters/wpb_ai_content_type_list) | Filters the list of content type options displayed in the "Content type" dropdown of the WPBakery AI popup. |
 | [`wpb_ai_modal_type_dependency`](/devs/hooks/filters/wpb_ai_modal_type_dependency) | Filters the mapping between parameter types and their AI modal template paths. |
 | [`wpb_ai_number_of_symbols_list`](/devs/hooks/filters/wpb_ai_number_of_symbols_list) | Filters the list of content length options displayed in the "Length" dropdown of the WPBakery AI popup. |
