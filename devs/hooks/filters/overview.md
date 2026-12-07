@@ -207,6 +207,8 @@ function your_custom_function($value, $additional_params) {
 | [`wpb_cta_text`](/devs/hooks/filters/wpb_cta_text) | Filters the call-to-action text HTML output in the CTA Button element. |
 | [`wpb_custom_html_elements`](/devs/hooks/filters/wpb_custom_html_elements) | Filters the list of element shortcode tags that are considered to contain custom HTML. |
 | [`wpb_custom_onclick_elements`](/devs/hooks/filters/wpb_custom_onclick_elements) | Filters the list of element shortcode tags that can output custom onclick JavaScript. |
+| [`wpb_design_options_default_value`](/devs/hooks/filters/wpb_design_options_default_value) | Filters the default Design Options values of an element, shown as placeholders in its Design Options tab in the editor. |
+| [`wpb_design_options_subsections`](/devs/hooks/filters/wpb_design_options_subsections) | Filters the sub-sections listed under Design settings in the WPBakery admin navigation. |
 | [`wpb_disable_local_fonts`](/devs/hooks/filters/wpb_disable_local_fonts) | Filters whether to disable the local Google Fonts feature. |
 | [`wpb_download_all_google_fonts`](/devs/hooks/filters/wpb_download_all_google_fonts) | Filters whether to download all Google Fonts for local hosting instead of only the fonts used on the site. |
 | [`wpb_edit_element_additional_settings_menu_titles`](/devs/hooks/filters/wpb_edit_element_additional_settings_menu_titles) | Filters the labels used for the items in the "additional settings" menu of the edit element modal. |
@@ -216,11 +218,17 @@ function your_custom_function($value, $additional_params) {
 | [`wpb_enqueue_frontend_editor_css`](/devs/hooks/filters/wpb_enqueue_frontend_editor_css) | Filters the list of CSS stylesheet handles to enqueue in the frontend editor. |
 | [`wpb_get_ai_icon_template`](/devs/hooks/filters/wpb_get_ai_icon_template) | Filters the template path used to render the AI icon for a given field. |
 | [`wpb_is_post_custom_layout_blank`](/devs/hooks/filters/wpb_is_post_custom_layout_blank) | Filters whether the current post uses a blank custom layout. |
+| [`wpb_load_shortcode_css_file`](/devs/hooks/filters/wpb_load_shortcode_css_file) | Filters whether to load an individual element CSS file in the optimized CSS mode. |
 | [`wpb_module_ai_element_param_types`](/devs/hooks/filters/wpb_module_ai_element_param_types) | Filters the list of element parameter types that display the AI icon in the editor. |
 | [`wpb_module_ai_text_field_words`](/devs/hooks/filters/wpb_module_ai_text_field_words) | Filters the list of keywords used to determine whether a `textfield` parameter should display the AI icon. |
 | [`wpb_module_ai_type_response_route_lib`](/devs/hooks/filters/wpb_module_ai_type_response_route_lib) | Filters the routing configuration that maps element parameter types to their AI response handler classes and API endpoints. |
 | [`wpb_navbar_getControlScreenSize`](/devs/hooks/filters/wpb_navbar_getControlScreenSize) | Filters the device list of the responsive preview dropdown in the navigation bar of both editors. |
 | [`wpb_set_post_custom_meta`](/devs/hooks/filters/wpb_set_post_custom_meta) | Filters the custom meta values associated with a post in the editor. |
+| [`wpb_settings_breadcrumb_items`](/devs/hooks/filters/wpb_settings_breadcrumb_items) | Filters the breadcrumb items shown at the top of a WPBakery settings page. |
+| [`wpb_settings_has_page_title`](/devs/hooks/filters/wpb_settings_has_page_title) | Filters whether the current WPBakery settings page should display a title and breadcrumb below the navigation bar. |
+| [`wpb_settings_nav_children`](/devs/hooks/filters/wpb_settings_nav_children) | Filters the sub-items shown below a parent entry in the WPBakery settings navigation sidebar. |
+| [`wpb_settings_page_title`](/devs/hooks/filters/wpb_settings_page_title) | Filters the title shown below the breadcrumb on a WPBakery settings page. |
+| [`wpb_settings_tab_has_cards`](/devs/hooks/filters/wpb_settings_tab_has_cards) | Filters whether a WPBakery settings tab renders its sections as cards using the updated settings layout. |
 | [`wpb_shortcode_acf_display_when_empty_value`](/devs/hooks/filters/wpb_shortcode_acf_display_when_empty_value) | Filters whether the ACF (Advanced Custom Fields) shortcode element should render output when the field value is empty. |
 | [`wpb_toggle_heading`](/devs/hooks/filters/wpb_toggle_heading) | Filters the heading HTML output of the Toggle (FAQ) element. |
 | [`wpb_update_post_param_list`](/devs/hooks/filters/wpb_update_post_param_list) | Filters the list of post parameter names that WPBakery will update when saving a post from the editor. |
