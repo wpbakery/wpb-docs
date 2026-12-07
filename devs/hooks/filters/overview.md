@@ -49,6 +49,7 @@ function your_custom_function($value, $additional_params) {
 | [`vc_css_editor`](/devs/hooks/filters/vc_css_editor) | Filters the complete HTML output of the CSS Editor (Design Options) parameter field. |
 | [`vc_css_editor_background_image_control`](/devs/hooks/filters/vc_css_editor_background_image_control) | Filters the HTML output of the background image control in the CSS Editor (Design Options). |
 | [`vc_css_editor_background_style_options_data`](/devs/hooks/filters/vc_css_editor_background_style_options_data) | Filters the available background style options in the CSS Editor (Design Options). |
+| [`vc_css_editor_border_radius_corners`](/devs/hooks/filters/vc_css_editor_border_radius_corners) | Filters the corner inputs rendered in the border radius box of the CSS Editor (Design Options). |
 | [`vc_css_editor_border_radius_options_data`](/devs/hooks/filters/vc_css_editor_border_radius_options_data) | Filters the available border radius options in the CSS Editor (Design Options). |
 | [`vc_css_editor_border_style_options_data`](/devs/hooks/filters/vc_css_editor_border_style_options_data) | Filters the available border style options in the CSS Editor (Design Options). |
 | [`vc_css_editor_layer_controls`](/devs/hooks/filters/vc_css_editor_layer_controls) | Filters the HTML output of a specific layer's input controls in the CSS Editor (Design Options) onion layout. |
