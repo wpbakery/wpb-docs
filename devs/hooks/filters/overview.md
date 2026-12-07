@@ -52,6 +52,7 @@ function your_custom_function($value, $additional_params) {
 | [`vc_css_editor_border_radius_options_data`](/devs/hooks/filters/vc_css_editor_border_radius_options_data) | Filters the available border radius options in the CSS Editor (Design Options). |
 | [`vc_css_editor_border_style_options_data`](/devs/hooks/filters/vc_css_editor_border_style_options_data) | Filters the available border style options in the CSS Editor (Design Options). |
 | [`vc_css_editor_layer_controls`](/devs/hooks/filters/vc_css_editor_layer_controls) | Filters the HTML output of a specific layer's input controls in the CSS Editor (Design Options) onion layout. |
+| [`vc_css_editor_layer_label`](/devs/hooks/filters/vc_css_editor_layer_label) | Filters the HTML label markup for a design options layer in the CSS Editor (Design Options) onion layout. |
 | [`vc_css_editor_onion_layout`](/devs/hooks/filters/vc_css_editor_onion_layout) | Filters the HTML output of the onion layout (box model diagram) in the CSS Editor (Design Options). |
 | [`vc_custom_code_categories`](/devs/hooks/filters/vc_custom_code_categories) | Filters the list of tab categories displayed in the Custom Code popup panel. |
 | [`vc_custom_code_templates`](/devs/hooks/filters/vc_custom_code_templates) | Filters the list of tab templates used in the Custom Code popup panel. |
