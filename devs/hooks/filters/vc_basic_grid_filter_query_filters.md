@@ -7,6 +7,8 @@ hide_table_of_contents: true
 
 Filters the custom query string used in the Post Grid element when the post type is set to "custom". This allows modification of the custom WP_Query arguments before the grid queries posts.
 
+The `post_status` parameter of the returned query is always restricted to publicly registered post statuses. Any status values that are not public (for example `draft`, `pending`, or `future`) are silently removed, and if no public statuses remain after filtering the full list of public statuses is used instead.
+
 ## Parameters
 
 | Parameter | Type | Description |
