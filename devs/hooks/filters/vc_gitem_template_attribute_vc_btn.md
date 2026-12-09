@@ -7,6 +7,8 @@ hide_table_of_contents: true
 
 Filters the rendered button output used in grid item templates, particularly for the "Load More" button in pageable grid elements.
 
+For the Button element (`wpb_btn`) use [`vc_gitem_template_attribute_wpb_btn`](/devs/hooks/filters/vc_gitem_template_attribute_wpb_btn).
+
 ## Parameters
 
 | Parameter | Type | Description |

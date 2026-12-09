@@ -3,6 +3,8 @@
 
 /** @type {{from: string, to: string}[]} */
 const redirects = [
+  // Filter renamed in WPBakery 9.0.
+  {from: '/devs/hooks/filters/vc_page-welcome-slugs-list', to: '/devs/hooks/filters/vc_page_welcome_slugs_list'},
   // GitHub Pages 301s /docs -> /docs/ which has no landing page; point it at the intro page instead
   {from: '/docs', to: '/docs/intro'},
   {from: '/docs/developers-how-tos', to: '/devs/developer-tutorials/overview'},

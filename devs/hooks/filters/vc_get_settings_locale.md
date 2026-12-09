@@ -11,7 +11,11 @@ Filters the array of localized strings used by the WPBakery settings page JavaSc
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `$locale` | `array` | An associative array of locale strings for the settings page (e.g., `'saving' => 'Saving...'`, `'save' => 'Save Changes'`, `'saved' => 'Design Options successfully saved.'`). |
+| `$locale` | `array` | An associative array of locale strings for the settings page (e.g., `'loading' => 'Loading'`, `'save' => 'Save changes'`, `'saved' => 'Design Options successfully saved.'`). |
+
+:::note Changed in 9.0
+The `saving` key (`'Saving...'`) was replaced by `loading` (`'Loading'`). A callback that sets `$locale['saving']` no longer changes any text, and `i18nLocaleSettings.saving` is undefined in JavaScript. Use the `loading` key instead.
+:::
 
 ## Usage
 
