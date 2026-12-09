@@ -51,8 +51,8 @@ function your_custom_function($value, $additional_params) {
 | [`vc_css_editor_background_style_options_data`](/devs/hooks/filters/vc_css_editor_background_style_options_data) | Filters the available background style options in the CSS Editor (Design Options). |
 | [`vc_css_editor_border_radius_options_data`](/devs/hooks/filters/vc_css_editor_border_radius_options_data) | Filters the available border radius options in the CSS Editor (Design Options). |
 | [`vc_css_editor_border_style_options_data`](/devs/hooks/filters/vc_css_editor_border_style_options_data) | Filters the available border style options in the CSS Editor (Design Options). |
-| [`vc_css_editor_layer_inputs`](/devs/hooks/filters/vc_css_editor_layer_inputs) | Filters the HTML of the four margin inputs in the CSS Editor (Design Options) box, without the label. |
 | [`vc_css_editor_layer_controls`](/devs/hooks/filters/vc_css_editor_layer_controls) | Filters the HTML output of a specific layer's input controls in the CSS Editor (Design Options) onion layout. |
+| [`vc_css_editor_layer_inputs`](/devs/hooks/filters/vc_css_editor_layer_inputs) | Filters the HTML of the four margin inputs in the CSS Editor (Design Options) box, without the label. |
 | [`vc_css_editor_onion_layout`](/devs/hooks/filters/vc_css_editor_onion_layout) | Filters the HTML output of the onion layout (box model diagram) in the CSS Editor (Design Options). |
 | [`vc_css_editor_units`](/devs/hooks/filters/vc_css_editor_units) | Filters the units offered in the unit selector of the margin, border and padding layers in Design Options. |
 | [`vc_custom_code_categories`](/devs/hooks/filters/vc_custom_code_categories) | Filters the list of tab categories displayed in the Custom Code popup panel. |
@@ -102,10 +102,10 @@ function your_custom_function($value, $additional_params) {
 | [`vc_gitem_template_attribute_post_image_url_value`](/devs/hooks/filters/vc_gitem_template_attribute_post_image_url_value) | Filters the post image URL value used in grid item templates. |
 | [`vc_gitem_template_attribute_post_title`](/devs/hooks/filters/vc_gitem_template_attribute_post_title) | Filters the post title used in the `title` attribute of lightbox image links within grid item templates. |
 | [`vc_gitem_template_attribute_vc_btn`](/devs/hooks/filters/vc_gitem_template_attribute_vc_btn) | Filters the rendered button output used in grid item templates, particularly for the "Load More" button in pageable grid elements. |
-| [`vc_gitem_template_attribute_wpb_btn`](/devs/hooks/filters/vc_gitem_template_attribute_wpb_btn) | Filters the rendered output of the Button element (`wpb_btn`) in Grid Builder item templates. |
 | [`vc_gitem_template_attribute_woocommerce_order_{field}`](/devs/hooks/filters/vc_gitem_template_attribute_woocommerce_order_field) | Dynamic filter that allows modification of WooCommerce order field values displayed in grid item templates. |
 | [`vc_gitem_template_attribute_woocommerce_product_{field}`](/devs/hooks/filters/vc_gitem_template_attribute_woocommerce_product_field) | Dynamic filter that allows modification of WooCommerce product field values displayed in grid item templates. |
 | [`vc_gitem_template_attribute_woocommerce_product_link_value`](/devs/hooks/filters/vc_gitem_template_attribute_woocommerce_product_link_value) | Filters the WooCommerce "Add to Cart" URL for a product displayed in a grid item template. |
+| [`vc_gitem_template_attribute_wpb_btn`](/devs/hooks/filters/vc_gitem_template_attribute_wpb_btn) | Filters the rendered output of the Button element (`wpb_btn`) in Grid Builder item templates. |
 | [`vc_gitem_zone_grid_item_not_content_shortcodes`](/devs/hooks/filters/vc_gitem_zone_grid_item_not_content_shortcodes) | Filters the list of shortcodes that are not allowed inside the content zone of a grid item. |
 | [`vc_gitem_zone_image_block_link`](/devs/hooks/filters/vc_gitem_zone_image_block_link) | Filters the image block link HTML in a grid item zone. |
 | [`vc_global_js_data`](/devs/hooks/filters/vc_global_js_data) | Filters the global JavaScript data object (`vcData`) that is localized and made available to the WPBakery settings page scripts. |
@@ -164,10 +164,10 @@ function your_custom_function($value, $additional_params) {
 | [`vc_settings-tab-submit-button-attributes-{tab}`](/devs/hooks/filters/vc_settings-tab-submit-button-attributes-tab) | Filters the submit button attributes for a specific settings tab. |
 | [`vc_settings-tab-submit-button-attributes`](/devs/hooks/filters/vc_settings-tab-submit-button-attributes) | Filters the HTML attributes array for the submit button on WPBakery settings tabs. |
 | [`vc_settings_exclude_post_type`](/devs/hooks/filters/vc_settings_exclude_post_type) | Filters the list of post types excluded from the WPBakery Role Manager settings. |
-| [`vc_settings_page_title_info`](/devs/hooks/filters/vc_settings_page_title_info) | Filters the tooltip text shown next to the title of a WPBakery settings page. |
 | [`vc_settings_page_show_color-picker-tab`](/devs/hooks/filters/vc_settings_page_show_color-picker-tab) | Filters whether the Color Picker Settings tab is displayed on the WPBakery Page Builder settings page. |
 | [`vc_settings_page_show_design_tabs`](/devs/hooks/filters/vc_settings_page_show_design_tabs) | Controls whether the Design Options tab is displayed on the WPBakery Page Builder settings page when the plugin is activated as a theme-bundled... |
 | [`vc_settings_page_show_typography_tab`](/devs/hooks/filters/vc_settings_page_show_typography_tab) | Controls whether the Typography tab is displayed on the WPBakery Page Builder settings page. |
+| [`vc_settings_page_title_info`](/devs/hooks/filters/vc_settings_page_title_info) | Filters the tooltip text shown next to the title of a WPBakery settings page. |
 | [`vc_settings_tabs`](/devs/hooks/filters/vc_settings_tabs) | Filters the array of settings tabs displayed on the WPBakery Page Builder settings page. |
 | [`vc_shared_templates_import_shortcodes`](/devs/hooks/filters/vc_shared_templates_import_shortcodes) | Filters the list of shortcodes and their attribute keys that should be processed during shared template import for ID remapping. |
 | [`vc_shortcode_content_filter`](/devs/hooks/filters/vc_shortcode_content_filter) | Filter the output of elements before it is rendered in the shortcode template. |

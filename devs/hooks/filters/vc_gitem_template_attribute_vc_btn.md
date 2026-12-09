@@ -13,7 +13,7 @@ For the Button element (`wpb_btn`) use [`vc_gitem_template_attribute_wpb_btn`](/
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `$value` | string | The current button value (empty string by default). |
+| `$value` | string | The button HTML. WPBakery renders the button in its own callback at priority 10, so callbacks at a later priority get the rendered button. |
 | `$data` | array | An associative array containing `post` (WP_Post or stdClass object) and `data` (string with button shortcode output). |
 
 ## Usage
