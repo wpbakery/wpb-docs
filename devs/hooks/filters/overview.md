@@ -225,7 +225,7 @@ function your_custom_function($value, $additional_params) {
 | [`wpb_navbar_getControlScreenSize`](/devs/hooks/filters/wpb_navbar_getControlScreenSize) | Filters the device list of the responsive preview dropdown in the navigation bar of both editors. |
 | [`wpb_set_post_custom_meta`](/devs/hooks/filters/wpb_set_post_custom_meta) | Filters the custom meta values associated with a post in the editor. |
 | [`wpb_settings_breadcrumb_items`](/devs/hooks/filters/wpb_settings_breadcrumb_items) | Filters the breadcrumb items shown at the top of a WPBakery settings page. |
-| [`wpb_settings_has_page_title`](/devs/hooks/filters/wpb_settings_has_page_title) | Filters whether the current WPBakery settings page should display a title and breadcrumb below the navigation bar. |
+| [`wpb_settings_has_page_title`](/devs/hooks/filters/wpb_settings_has_page_title) | Filters whether the current WPBakery settings page shows the updated header with the breadcrumb and page title. |
 | [`wpb_settings_nav_children`](/devs/hooks/filters/wpb_settings_nav_children) | Filters the sub-items shown below a parent entry in the WPBakery settings navigation sidebar. |
 | [`wpb_settings_page_title`](/devs/hooks/filters/wpb_settings_page_title) | Filters the title shown below the breadcrumb on a WPBakery settings page. |
 | [`wpb_settings_tab_has_cards`](/devs/hooks/filters/wpb_settings_tab_has_cards) | Filters whether a WPBakery settings tab renders its sections as cards using the updated settings layout. |

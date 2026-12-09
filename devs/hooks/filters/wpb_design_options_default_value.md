@@ -5,7 +5,9 @@ hide_table_of_contents: true
 
 # wpb_design_options_default_value
 
-Filters the default Design Options values of an element, shown as placeholders in its Design Options tab in the editor. Use this to set global spacing defaults — for example, to reflect the margins and paddings defined in the Skin Builder.
+Filters the default Design Options values of an element, shown as placeholders in its Design Options tab in the editor. Use this to change the default spacing values shown to users. WPBakery itself uses this filter to show the spacing set in Skin Builder.
+
+The filter runs for every element and gets no element tag, so a change applies to all elements and replaces values that some elements set for themselves.
 
 ## Parameters
 
