@@ -7,11 +7,13 @@ hide_table_of_contents: true
 
 Filters the rendered button output used in grid item templates, particularly for the "Load More" button in pageable grid elements.
 
+For the Button element (`wpb_btn`) use [`vc_gitem_template_attribute_wpb_btn`](/devs/hooks/filters/vc_gitem_template_attribute_wpb_btn).
+
 ## Parameters
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `$value` | string | The current button value (empty string by default). |
+| `$value` | string | The button HTML. WPBakery renders the button in its own callback at priority 10, so callbacks at a later priority get the rendered button. |
 | `$data` | array | An associative array containing `post` (WP_Post or stdClass object) and `data` (string with button shortcode output). |
 
 ## Usage

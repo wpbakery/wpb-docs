@@ -52,7 +52,9 @@ function your_custom_function($value, $additional_params) {
 | [`vc_css_editor_border_radius_options_data`](/devs/hooks/filters/vc_css_editor_border_radius_options_data) | Filters the available border radius options in the CSS Editor (Design Options). |
 | [`vc_css_editor_border_style_options_data`](/devs/hooks/filters/vc_css_editor_border_style_options_data) | Filters the available border style options in the CSS Editor (Design Options). |
 | [`vc_css_editor_layer_controls`](/devs/hooks/filters/vc_css_editor_layer_controls) | Filters the HTML output of a specific layer's input controls in the CSS Editor (Design Options) onion layout. |
+| [`vc_css_editor_layer_inputs`](/devs/hooks/filters/vc_css_editor_layer_inputs) | Filters the HTML of the four margin inputs in the CSS Editor (Design Options) box, without the label. |
 | [`vc_css_editor_onion_layout`](/devs/hooks/filters/vc_css_editor_onion_layout) | Filters the HTML output of the onion layout (box model diagram) in the CSS Editor (Design Options). |
+| [`vc_css_editor_units`](/devs/hooks/filters/vc_css_editor_units) | Filters the units offered in the unit selector of the margin, border and padding layers in Design Options. |
 | [`vc_custom_code_categories`](/devs/hooks/filters/vc_custom_code_categories) | Filters the list of tab categories displayed in the Custom Code popup panel. |
 | [`vc_custom_code_templates`](/devs/hooks/filters/vc_custom_code_templates) | Filters the list of tab templates used in the Custom Code popup panel. |
 | [`vc_custom_heading_template_use_wrapper`](/devs/hooks/filters/vc_custom_heading_template_use_wrapper) | Filters whether the Custom Heading element should use an additional wrapper `<div>` around the heading tag. |
@@ -103,6 +105,7 @@ function your_custom_function($value, $additional_params) {
 | [`vc_gitem_template_attribute_woocommerce_order_{field}`](/devs/hooks/filters/vc_gitem_template_attribute_woocommerce_order_field) | Dynamic filter that allows modification of WooCommerce order field values displayed in grid item templates. |
 | [`vc_gitem_template_attribute_woocommerce_product_{field}`](/devs/hooks/filters/vc_gitem_template_attribute_woocommerce_product_field) | Dynamic filter that allows modification of WooCommerce product field values displayed in grid item templates. |
 | [`vc_gitem_template_attribute_woocommerce_product_link_value`](/devs/hooks/filters/vc_gitem_template_attribute_woocommerce_product_link_value) | Filters the WooCommerce "Add to Cart" URL for a product displayed in a grid item template. |
+| [`vc_gitem_template_attribute_wpb_btn`](/devs/hooks/filters/vc_gitem_template_attribute_wpb_btn) | Filters the rendered output of the Button element (`wpb_btn`) in Grid Builder item templates. |
 | [`vc_gitem_zone_grid_item_not_content_shortcodes`](/devs/hooks/filters/vc_gitem_zone_grid_item_not_content_shortcodes) | Filters the list of shortcodes that are not allowed inside the content zone of a grid item. |
 | [`vc_gitem_zone_image_block_link`](/devs/hooks/filters/vc_gitem_zone_image_block_link) | Filters the image block link HTML in a grid item zone. |
 | [`vc_global_js_data`](/devs/hooks/filters/vc_global_js_data) | Filters the global JavaScript data object (`vcData`) that is localized and made available to the WPBakery settings page scripts. |
@@ -136,7 +139,7 @@ function your_custom_function($value, $additional_params) {
 | [`vc_mapper_attribute_{type}`](/devs/hooks/filters/vc_mapper_attribute_type) | Filters a shortcode param attribute by its type during mapping. |
 | [`vc_nav_control_list`](/devs/hooks/filters/vc_nav_control_list) | Filters the list of navbar controls displayed in the WPBakery editor navigation bar. |
 | [`vc_nav_front_logo`](/devs/hooks/filters/vc_nav_front_logo) | Filters the HTML output of the WPBakery Page Builder logo displayed in the frontend editor navbar. |
-| [`vc_page-welcome-slugs-list`](/devs/hooks/filters/vc_page-welcome-slugs-list) | Filters the list of tab slugs and labels displayed on the WPBakery Welcome screen. |
+| [`vc_page_welcome_slugs_list`](/devs/hooks/filters/vc_page_welcome_slugs_list) | Filters the list of tab slugs and labels displayed on the WPBakery Welcome screen. |
 | [`vc_param_animation_style_list`](/devs/hooks/filters/vc_param_animation_style_list) | Filters the list of available CSS animation styles for the animation_style parameter type. |
 | [`vc_param_group_render_filter`](/devs/hooks/filters/vc_param_group_render_filter) | Filters the rendered HTML output of a param_group field. |
 | [`vc_path_filter`](/devs/hooks/filters/vc_path_filter) | Filters file paths resolved by the `Vc_Manager::path()` method. |
@@ -164,6 +167,7 @@ function your_custom_function($value, $additional_params) {
 | [`vc_settings_page_show_color-picker-tab`](/devs/hooks/filters/vc_settings_page_show_color-picker-tab) | Filters whether the Color Picker Settings tab is displayed on the WPBakery Page Builder settings page. |
 | [`vc_settings_page_show_design_tabs`](/devs/hooks/filters/vc_settings_page_show_design_tabs) | Controls whether the Design Options tab is displayed on the WPBakery Page Builder settings page when the plugin is activated as a theme-bundled... |
 | [`vc_settings_page_show_typography_tab`](/devs/hooks/filters/vc_settings_page_show_typography_tab) | Controls whether the Typography tab is displayed on the WPBakery Page Builder settings page. |
+| [`vc_settings_page_title_info`](/devs/hooks/filters/vc_settings_page_title_info) | Filters the tooltip text shown next to the title of a WPBakery settings page. |
 | [`vc_settings_tabs`](/devs/hooks/filters/vc_settings_tabs) | Filters the array of settings tabs displayed on the WPBakery Page Builder settings page. |
 | [`vc_shared_templates_import_shortcodes`](/devs/hooks/filters/vc_shared_templates_import_shortcodes) | Filters the list of shortcodes and their attribute keys that should be processed during shared template import for ID remapping. |
 | [`vc_shortcode_content_filter`](/devs/hooks/filters/vc_shortcode_content_filter) | Filter the output of elements before it is rendered in the shortcode template. |
@@ -200,6 +204,7 @@ function your_custom_function($value, $additional_params) {
 | [`vc_wpbakery_shortcode_get_column_controls_modular_template`](/devs/hooks/filters/vc_wpbakery_shortcode_get_column_controls_modular_template) | Filters the template file path used for rendering modular column controls in the backend editor. |
 | [`vc_wpbakery_shortcode_get_controls_list`](/devs/hooks/filters/vc_wpbakery_shortcode_get_controls_list) | Filters the list of control actions available for a shortcode element in the backend editor (e.g., edit, clone, copy, delete). |
 | [`vc_wpbakeryshortcode_single_param_html_holder_value`](/devs/hooks/filters/vc_wpbakeryshortcode_single_param_html_holder_value) | Filters the parameter value used when rendering a single param HTML holder in the backend editor. |
+| [`wpb_advanced_section_elements`](/devs/hooks/filters/wpb_advanced_section_elements) | Filters the list of elements whose edit panel is split into General, Design Options, Parallax, Animation and Advanced sections. |
 | [`wpb_ai_content_type_list`](/devs/hooks/filters/wpb_ai_content_type_list) | Filters the list of content type options displayed in the "Content type" dropdown of the WPBakery AI popup. |
 | [`wpb_ai_modal_type_dependency`](/devs/hooks/filters/wpb_ai_modal_type_dependency) | Filters the mapping between parameter types and their AI modal template paths. |
 | [`wpb_ai_number_of_symbols_list`](/devs/hooks/filters/wpb_ai_number_of_symbols_list) | Filters the list of content length options displayed in the "Length" dropdown of the WPBakery AI popup. |

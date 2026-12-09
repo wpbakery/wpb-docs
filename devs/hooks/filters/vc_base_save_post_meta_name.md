@@ -14,6 +14,12 @@ Filters the post meta value before it is saved during post update. The dynamic p
 | `$post_param` | mixed | The meta value retrieved from the POST data. |
 | `$id` | int | The post ID. |
 
+## Return value
+
+- A non-empty value is saved as the `_wpb_post_{meta_name}` post meta.
+- An empty value (for example `''`) deletes the post meta.
+- `null` leaves the stored value unchanged. WPBakery uses this for `custom_js_header` and `custom_js_footer`: when the current user can't add unfiltered HTML, the custom JS of the page is kept as it was instead of being overwritten.
+
 ## Usage
 
 ```php

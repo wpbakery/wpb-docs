@@ -89,6 +89,7 @@ function your_custom_function($param1, $param2) {
 | [`vc_page_settings_build`](/devs/hooks/actions/vc_page_settings_build) | Fires after the WPBakery settings page tabs have been built and their load callbacks registered. |
 | [`vc_page_settings_render-{page}`](/devs/hooks/actions/vc_page_settings_render_page) | Dynamic action that fires before a specific WPBakery settings page is rendered. |
 | [`vc_plugins_loaded`](/devs/hooks/actions/vc_plugins_loaded) | Fires when WPBakery Page Builder has finished loading during the WordPress `plugins_loaded` hook. |
+| [`vc_settings_page_header_actions`](/devs/hooks/actions/vc_settings_page_header_actions) | Fires after the title of a WPBakery settings page; output controls on the right side of the title. |
 | [`vc_settings_set_sections`](/devs/hooks/actions/vc_settings_set_sections) | Fires after all settings sections and tabs have been configured. |
 | [`vc_settings_tab-{tab}`](/devs/hooks/actions/vc_settings_tab_tab) | Dynamic action that fires for each registered settings tab during section initialization. |
 | [`vc_templates_delete_templates`](/devs/hooks/actions/vc_templates_delete_templates) | Fires when a template deletion is requested for a non-default template type. |
