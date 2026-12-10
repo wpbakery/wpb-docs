@@ -7,7 +7,7 @@ hide_table_of_contents: true
 
 Filters whether a WPBakery settings tab renders its sections as cards using the updated settings layout. Return `true` to use the card layout for a custom tab, or `false` to fall back to the classic `do_settings_sections()` output.
 
-By default it is `true` for the `general`, `typography`, `custom_css` and `custom_js` tabs. WPBakery also turns it on for some of its other tabs through this filter.
+By default it is `true` for the `general`, `typography`, `custom_css`, `custom_js` and `custom_html` tabs. WPBakery also turns it on for some of its other tabs through this filter.
 
 ## Parameters
 
