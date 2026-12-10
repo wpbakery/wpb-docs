@@ -26,7 +26,6 @@ function your_custom_function($value, $additional_params) {
 | [`vc-tta-get-params-tabs-list`](/devs/hooks/filters/vc-tta-get-params-tabs-list) | Filters the TTA (Tabs, Tours, Accordions) tabs list HTML output before it is returned. |
 | [`vc-ui-pointers`](/devs/hooks/filters/vc-ui-pointers) | Filters the list of UI pointers (admin help tooltips) registered for the current screen. |
 | [`vc_add_element_box_buttons`](/devs/hooks/filters/vc_add_element_box_buttons) | Filters the rendered HTML output of the add element box buttons. |
-| [`vc_add_element_categories`](/devs/hooks/filters/vc_add_element_categories) | Filters the tab categories displayed in the "Add Element" panel. |
 | [`vc_add_new_elements_to_box`](/devs/hooks/filters/vc_add_new_elements_to_box) | Filters the list of mapped shortcodes displayed in the "Add Element" box. |
 | [`vc_animation_style_render_filter`](/devs/hooks/filters/vc_animation_style_render_filter) | Filters the rendered output of the animation style parameter field. |
 | [`vc_autocomplete_{tag}_{param_name}_callback`](/devs/hooks/filters/vc_autocomplete_callback) | Provides autocomplete suggestions for a specific shortcode parameter via AJAX. |
