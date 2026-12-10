@@ -7,7 +7,7 @@ hide_table_of_contents: true
 
 Filters whether the current WPBakery settings page shows the updated header: a breadcrumb, the page title and the header actions. Return `true` for pages that use the updated settings layout. With `false`, the page shows the classic "WPBakery Page Builder Settings" heading instead. The filter has no effect on the Welcome page.
 
-By default it is `true` for the `vc-general`, `vc-roles`, `vc-typography`, `vc-automapper`, `vc-custom_css` and `vc-custom_js` pages. WPBakery also turns it on for some of its other pages through this filter.
+By default it is `true` for the `vc-general`, `vc-roles`, `vc-typography`, `vc-automapper`, `vc-custom_css`, `vc-custom_js` and `vc-custom_html` pages. WPBakery also turns it on for some of its other pages through this filter.
 
 ## Parameters
 
