@@ -51,6 +51,11 @@ This comprehensive collection of guides covers everything from creating custom e
     <p>Add the CSS editor and design options tab to your custom elements.</p>
   </a>
 
+  <a href="/devs/developer-tutorials/add-responsiveness-with-custom-elements" className="topic-card">
+    <h3>Add responsiveness with custom elements</h3>
+    <p>Let users set different param values for each device in your custom elements.</p>
+  </a>
+
   <a href="/devs/developer-tutorials/create-new-param-type" className="topic-card">
     <h3>Create new param type</h3>
     <p>Build completely custom parameter types for your elements.</p>
