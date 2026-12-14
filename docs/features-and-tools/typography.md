@@ -6,8 +6,6 @@ sidebar_position: 5
 hide_table_of_contents: true
 ---
 
-***Since 8.0***
-
 With an active support tenure, the Typography feature in WPBakery Page Builder allows you to seamlessly integrate fonts from third-party sources such as Google Fonts and Adobe Fonts.
 Follow the steps below to synchronize and apply these fonts to the elements that support them:
 
@@ -32,3 +30,5 @@ If you have an Adobe Fonts setup for a web project, you can add these fonts dire
 3. Go to **WPBakery Page Builder** – **Typography** – **Adobe Fonts**.
 4. Paste the **Adobe Web Project ID** into the designated field and synchronize.
 5. The fonts from this project will now be available within WPBakery Page Builder elements that support custom font options.
+
+Available since version 8.0.

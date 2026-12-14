@@ -15,8 +15,6 @@ Starting with WPBakery 9.1, you can use the **Copy Design Options** feature to c
 
 ### How to copy and paste Design Options
 
-![Copy Design Options menu in the Design Options tab](/img/screenshots/copy-design-options.webp)
-
 1. Open the element you want to copy the styling from.
 2. Go to the **Design Options** tab.
 3. Open the menu (≡) at the top and select **Copy**.
@@ -27,18 +25,21 @@ The copied settings will be applied to the selected element.
 
 You can also copy and paste Design Options **between different pages**, making it easier to reuse existing styles across your website.
 
+import ZoomImage from '@site/src/components/ZoomImage';
+
+<div style={{display: 'flex', flexWrap: 'wrap', gap: '16px', alignItems: 'flex-start'}}>
+  <ZoomImage src="/img/screenshots/copy-design-options-menu.webp" alt="Design Options menu button in the element settings window" />
+  <ZoomImage src="/img/screenshots/copy-design-options-menu-items.webp" alt="Copy Design Options and Paste Design Options menu items" />
+</div>
+
 ### What settings can I copy?
 
 The feature copies supported values from the Design Options tab, including spacing, borders, backgrounds, colors, and other available styling settings.
 
 It only copies Design Options settings, not all attributes or content of the element.
 
-### Can I copy custom Design Options added by third-party developers?
+### Can I copy element params added by third-party developers?
 
 Custom attributes added to Design Options by third-party themes or plugins are not copied automatically.
 
 Developers can add support for their custom attributes using a dedicated hook. For instructions, see [How to add copy/paste to a third-party element](https://kb.wpbakery.com/devs/developer-tutorials/add-copy-paste-to-third-party-element) in the WPBakery Developer Knowledge Base.
-
-### Can I copy Design Options between different websites?
-
-Copying Design Options between different websites is currently being investigated. For now, the feature supports copying between elements on the same page or across different pages within a website.

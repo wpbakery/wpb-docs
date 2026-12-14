@@ -7,8 +7,6 @@ hide_table_of_contents: true
 slug: /tutorials/how-to-insert-google-maps
 ---
 
-***Since 8.3***
-
 Starting with version 8.3, WPBakery Page Builder introduced an improved Google Maps element, making it easier to embed a map by simply entering a location instead of an embed iframe code.
 
 The new Google Maps element allows you to display a map for any desired location by typing the address or place name directly. It also includes controls for zoom level, map type, and map height for better customization.
@@ -40,3 +38,5 @@ Now you can go to your WordPress site and add Google Maps element for WPBakery P
 That's it – now you will have Google Maps on your WordPress site with just 3 simple steps.
 
 After that, you can set additional parameters for your newly added Google Map and Save it. Now you have your created Google Map on your WordPress site backed up by WPBakery Page Builder.
+
+Available since version 8.3.

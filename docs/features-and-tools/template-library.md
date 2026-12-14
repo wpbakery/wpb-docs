@@ -6,8 +6,6 @@ sidebar_position: 4
 hide_table_of_contents: true
 ---
 
-## ***Since 5.0***
-
 WPBakery Page Builder Template Library allows you to access beautiful predefined templates that have been created by WPBakery Page Builder team in collaboration with top-notch web design professionals. Template Library is being constantly updated by adding new templates that you can access with your direct WPBakery Page Builder license. Every template contains high-res free stock images that you are allowed to use in your projects (including commercial).
 
 ## Access Template Library
@@ -31,3 +29,5 @@ A quick step by step guide:
 <div style={{textAlign: 'center'}}>
   <iframe style={{maxWidth: '700px', width: '100%'}} height="450" src="https://www.youtube.com/embed/TB98sklo8Kw?start=150&feature=oembed&modestbranding=1&showinfo=0&rel=0" title="WPBakery Page Builder Tutorial For Beginners (2024)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
+
+Available since version 5.0.

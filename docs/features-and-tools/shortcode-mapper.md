@@ -6,8 +6,6 @@ sidebar_position: 8
 hide_table_of_contents: true
 ---
 
-***Since 4.1***
-
 Starting from WPBakery Page Builder version 4.1.0 it is possible to add 3rd party shortcodes by using build-in Shortcode Mapper which available under WP Dashboard -> WPBakery Page Builder -> My Shortcodes.
 
 ## Working with Shortcode Mapper
@@ -45,3 +43,5 @@ Each of the param contains **param name** which is actual parameter name accordi
 **Note:** Hidden field type means that this shortcode param will not be displayed in Element Parameters Window and will use Default value.
 
 **Default value**, if you need any and **description** which will be displayed under field in your shortcode element window.
+
+Available since version 4.1.

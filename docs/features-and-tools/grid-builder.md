@@ -5,8 +5,6 @@ sidebar_label: Grid builder
 sidebar_position: 6
 ---
 
-***Since 4.4***
-
 Starting from version 4.4 WPBakery Page Builder comes together with Grid Builder which allows to create and modify grid element templates for Post Grid, Masonry Post Grid, Media Grid and Masonry Media Grid. Grid Builder can be accessed via WordPress admin "Grid Elements".
 
 ## Interface
@@ -337,3 +335,5 @@ See how easy it is to create grid element template from scratch by using WPBaker
 <div style={{textAlign: 'center'}}>
   <iframe style={{maxWidth: '700px', width: '100%'}} height="450" src="https://www.youtube.com/embed/ER2njPVmsnk?feature=oembed&modestbranding=1&showinfo=0&rel=0" title="WPBakery Page Builder Grid Element Builder" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
+
+Available since version 4.4.
