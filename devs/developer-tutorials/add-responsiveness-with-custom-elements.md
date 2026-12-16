@@ -99,7 +99,7 @@ $css_class = apply_filters( 'vc_shortcodes_css_class', 'responsive-box', 'respon
 
 ## Placeholders
 
-A placeholder is a name in double curly braces that WPBakery replaces with the param value. Names are not case-sensitive, but don't put spaces inside the braces.
+A placeholder is a name in double curly braces that WPBakery replaces with the param value. Write the names in upper case and don't put spaces inside the braces. A declaration with a placeholder written any other way, for example `{{value}}`, is skipped.
 
 | Placeholder | Param type | Replaced with |
 |-------------|------------|---------------|
