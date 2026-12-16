@@ -235,6 +235,7 @@ function your_custom_function($value, $additional_params) {
 | [`wpb_settings_page_title`](/devs/hooks/filters/wpb_settings_page_title) | Filters the title shown below the breadcrumb on a WPBakery settings page. |
 | [`wpb_settings_tab_has_cards`](/devs/hooks/filters/wpb_settings_tab_has_cards) | Filters whether a WPBakery settings tab renders its sections as cards using the updated settings layout. |
 | [`wpb_shortcode_acf_display_when_empty_value`](/devs/hooks/filters/wpb_shortcode_acf_display_when_empty_value) | Filters whether the ACF (Advanced Custom Fields) shortcode element should render output when the field value is empty. |
+| [`wpb_shortcodes_css_post_id`](/devs/hooks/filters/wpb_shortcodes_css_post_id) | Filters the post whose element CSS is loaded on the current page, allowing CSS to be loaded on non-singular pages such as archive pages. |
 | [`wpb_toggle_heading`](/devs/hooks/filters/wpb_toggle_heading) | Filters the heading HTML output of the Toggle (FAQ) element. |
 | [`wpb_update_post_param_list`](/devs/hooks/filters/wpb_update_post_param_list) | Filters the list of post parameter names that WPBakery will update when saving a post from the editor. |
 | [`wpb_vc_js_status_filter`](/devs/hooks/filters/wpb_vc_js_status_filter) | Filters the WPBakery editor status for the current post. |
