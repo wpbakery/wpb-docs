@@ -25,6 +25,14 @@ Available since WPBakery Page Builder 9.3.
 <?php
 add_filter( 'wpb_element_extra_class', 'my_element_extra_class', 10, 3 );
 
+/**
+ * Add a custom class to the Text Block element.
+ *
+ * @param string $output Extra classes, with a leading space when not empty.
+ * @param string $tag    The element (shortcode) tag.
+ * @param array  $atts   The saved shortcode attributes.
+ * @return string Extra classes, with a leading space when not empty.
+ */
 function my_element_extra_class( $output, $tag, $atts ) {
     // Add a class to every Text Block element.
     if ( 'vc_column_text' === $tag && ! vc_has_class( 'my-text-block', $output ) ) {

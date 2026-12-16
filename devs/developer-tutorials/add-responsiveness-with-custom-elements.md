@@ -58,7 +58,13 @@ add_action( 'vc_before_init', function () {
     // 2. Add the class of the element.
     // The class name is the WPBakeryShortCode_ prefix and the "base" of the element.
     class WPBakeryShortCode_Responsive_Box extends WPBakeryShortCode {
-        // 3. Output the element.
+        /**
+         * 3. Output the element.
+         *
+         * @param array  $atts    Attributes of the element.
+         * @param string $content Content of the element. Not used here.
+         * @return string HTML of the element.
+         */
         public function content( $atts, $content = '' ) {
             $atts = vc_map_get_attributes( $this->getShortcode(), $atts );
 
