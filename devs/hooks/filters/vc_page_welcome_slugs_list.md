@@ -15,7 +15,7 @@ Before WPBakery Page Builder 9.0 this filter was called `vc_page-welcome-slugs-l
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `$tabs` | array | Associative array of tab slugs mapped to their display labels. Default tabs include `vc-welcome`, `vc-faq`, and `vc-resources`. |
+| `$tabs` | array | Associative array of tab slugs mapped to their display labels. Default tabs are `vc-welcome` and `vc-faq`. |
 
 ## Usage
 
