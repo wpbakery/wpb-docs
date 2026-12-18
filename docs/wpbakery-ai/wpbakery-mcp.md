@@ -130,6 +130,8 @@ For example, you can ask your AI client:
 
 The actions your AI client can perform depend on the abilities enabled on the MCP screen, the access level granted to its connection, and the abilities provided by your installed plugins and themes.
 
+![WPBakery MCP screen showing enabled WordPress and WooCommerce abilities with their access levels](/img/screenshots/wpbakery-mcp-wordpress-abilities.png)
+
 ## Frequently asked questions
 
 ### What is MCP?
