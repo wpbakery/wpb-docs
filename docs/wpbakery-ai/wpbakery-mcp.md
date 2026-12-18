@@ -165,3 +165,21 @@ Site and user information abilities are read-only. Users, plugins, and themes ca
 ### Where is the developer technical documentation?
 
 See the [WPBakery AI MCP developer documentation](/devs/wpbakery-ai/overview).
+
+### How can I control which WordPress abilities my AI client can use?
+
+Go to **WPBakery Page Builder > WPBakery AI > MCP** and turn on **WordPress abilities**. You can then enable or disable each listed ability. The **Access** column shows the access level an ability requires. The abilities your AI client can use also depend on the access level you granted when creating its MCP connection. Abilities marked **Read-only** can retrieve information but cannot change it. Abilities marked **Full access** require a connection with Full access and can make changes.
+
+Plugins such as WooCommerce may add abilities to the list. You can enable or disable those abilities individually. Abilities for managing users, plugins, or themes are not available.
+
+### Do I need to refresh MCP tools after updating the WPBakery AI plugin?
+
+It depends on how your AI client connects. ChatGPT keeps the tool list from when you added the app, so go to **Settings > Apps > WPBakery > Refresh** after updating the plugin. Until you refresh, ChatGPT may prompt you to refresh when you ask it to use a tool it does not have yet. The MCP screen shows an orange **Refresh required** label next to that client until you refresh.
+
+Claude and Cursor usually load the updated tools when you start a new chat or reconnect.
+
+If you run the MCP connection locally, upload the updated WPBakery AI plugin ZIP through your WordPress dashboard. The tools re-sync automatically after you replace the plugin version.
+
+### Does WPBakery MCP use my WPBakery AI credits?
+
+No. WPBakery MCP does not use your WPBakery AI Assistant credits. Your connected AI client handles the AI processing and its own usage limits or charges may apply.
