@@ -8,21 +8,22 @@ slug: /tutorials/how-to-add-post-or-media-grid
 description: Add Post Grid and Media Grid in WPBakery to display posts or images. Choose item templates, adjust layouts and configure loading options.
 ---
 
-Starting from WPBakery Page Builder version 4.4 there is new grid elements available:
+WPBakery includes grid elements for displaying posts, pages, custom post types, and images from your Media Library. Choose a post grid to display site content, or a media grid to create an image gallery. Each element also offers templates and settings to control the layout and how items appear.
 
-- Post Grid
-- Post Masonry Grid
-- Media Grid
-- Masonry media Grid
+1. Open your page in the WPBakery editor.
+2. Click **Add Element** and select the post or media grid element you need.
+3. Choose the content source or select your Media Library images.
+4. Open **Item Design** and choose a **Grid element template**.
+5. Adjust the layout and display settings, then save your changes.
 
-Grid elements are available under WPBakery Page Builder element menu.
+## Post Grid and Masonry Post Grid
 
-**Note:** "Post Grid" and "Masonry Post Grid" allows displaying posts, pages and custom posts type (Example: Woo Commerce Products) in grid format.
+Use the Post Grid or Masonry Post Grid element to display posts, pages, or custom post types on a page. Choose a template, select the content source, and adjust the number of items, columns, gap, and loading animation.
+
+You can display all matching items at once or choose a loading style such as Load More, lazy loading, or pagination. You can also set the number of items per page, filter posts, and adjust their order. The available settings depend on the selected display style.
+
+Watch the tutorial to see how to add and configure Post Grid and Masonry Post Grid elements, choose templates, and adjust their settings.
 
 <div style={{textAlign: 'center'}}>
   <iframe style={{maxWidth: '700px', width: '100%'}} height="450" src="https://www.youtube.com/embed/cqbuUURNTZc?feature=oembed&modestbranding=1&showinfo=0&rel=0" title="How to add post or media grid" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-</div>
-
-<div style={{textAlign: 'center'}}>
-  <iframe style={{maxWidth: '700px', width: '100%'}} height="450" src="https://www.youtube.com/embed/QC4kcrDckUA?feature=oembed&modestbranding=1&showinfo=0&rel=0" title="Media Grid Tutorial" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
