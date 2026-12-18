@@ -39,3 +39,7 @@ Use the Media Grid or Masonry Media Grid element to create a gallery from images
 Choose a display style to control how the images load. Depending on the style, you can set the number of items per page and adjust related controls. Use Design Options to adjust spacing, borders and backgrounds.
 
 Watch the tutorial to see how to add images, choose templates, and configure Media Grid and Masonry Media Grid elements.
+
+<div style={{textAlign: 'center'}}>
+  <iframe style={{maxWidth: '700px', width: '100%'}} height="450" src="https://www.youtube.com/embed/pYeb4MAPW6k?feature=oembed&modestbranding=1&showinfo=0&rel=0" title="How to add post or media grid" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
