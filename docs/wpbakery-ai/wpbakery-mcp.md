@@ -96,6 +96,40 @@ Review generated custom elements separately in Custom elements.
 
 <iframe style={{maxWidth: '800px', width: '100%'}} height="450" src="https://www.youtube.com/embed/xV10BrKBoh0" title="WPBakery MCP" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
+## Manage WordPress content and abilities
+
+WPBakery MCP can work with WordPress content and use abilities provided by WordPress, plugins, and themes. This lets your AI client perform supported actions on your website in addition to editing WPBakery layouts.
+
+### Manage WordPress content
+
+You can ask your AI client to manage posts and supported custom post types, categories, tags, custom fields, and media information. It can also update site settings such as the site title, tagline, logo, site icon, and homepage.
+
+For example, you can ask:
+
+> Create a draft post titled “Spring Garden Ideas” in the Gardening category. Add the text below as the content and set the uploaded garden photo as the featured image.
+
+> Change the site tagline to “Thoughtful design for everyday living” and set the About page as the homepage.
+
+WPBakery MCP uploads are subject to WordPress upload restrictions. MCP does not accept HTML, JavaScript, SVG, or XML files, even if your website otherwise permits those formats.
+
+### Choose which WordPress abilities your AI client can use
+
+WordPress abilities are off by default. To manage them, go to **WPBakery Page Builder > WPBakery AI > MCP**, turn on **WordPress abilities**, then enable or disable the listed abilities individually.
+
+The abilities shown depend on your website’s installed plugins and themes. If your WooCommerce installation provides compatible product-management abilities and you enable them, your AI client can use the supported actions to create or update products.
+
+The **Access** column shows the access level each ability has. Which abilities your AI client can use also depends on the access level you granted when creating its MCP connection. Abilities marked **Read-only** can retrieve information but cannot change it. Site information and user information abilities are read-only; user information can be retrieved, but users cannot be managed. Abilities marked Full access can make changes and are available only when the AI client’s connection has Full access.
+
+Abilities for managing plugins or themes are not available.
+
+For example, you can ask your AI client:
+
+> Create a draft product called “Ceramic Planter” in the Home and Garden category, using the price and description below.
+
+> Update the description of the “Ceramic Planter” product.
+
+The actions your AI client can perform depend on the abilities enabled on the MCP screen, the access level granted to its connection, and the abilities provided by your installed plugins and themes.
+
 ## Frequently asked questions
 
 ### What is MCP?
