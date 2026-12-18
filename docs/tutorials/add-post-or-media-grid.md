@@ -29,7 +29,7 @@ Watch the tutorial to see how to add and configure Post Grid and Masonry Post Gr
 </div>
 
 <div style={{textAlign: 'center'}}>
-  <iframe style={{maxWidth: '800px', width: '100%'}} height="450" src="https://www.youtube.com/embed/7YENUR1o5s4?feature=oembed&modestbranding=1&showinfo=0&rel=0" title="Element Design Options" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+  <iframe style={{maxWidth: '800px', width: '100%'}} height="450" src="https://www.youtube.com/embed/7YENUR1o5s4?feature=oembed&modestbranding=1&showinfo=0&rel=0" title="How to Use Post Grid and Masonry Post Grid element in WPBakery Page Builder" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
 
 ## Media Grid and Masonry Media Grid
