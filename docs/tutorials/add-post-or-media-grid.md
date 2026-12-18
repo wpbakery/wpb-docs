@@ -27,3 +27,7 @@ Watch the tutorial to see how to add and configure Post Grid and Masonry Post Gr
 <div style={{textAlign: 'center'}}>
   <iframe style={{maxWidth: '700px', width: '100%'}} height="450" src="https://www.youtube.com/embed/cqbuUURNTZc?feature=oembed&modestbranding=1&showinfo=0&rel=0" title="How to add post or media grid" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
+
+<div style={{textAlign: 'center'}}>
+  <iframe style={{maxWidth: '800px', width: '100%'}} height="450" src="https://www.youtube.com/embed/7YENUR1o5s4?feature=oembed&modestbranding=1&showinfo=0&rel=0" title="Element Design Options" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
