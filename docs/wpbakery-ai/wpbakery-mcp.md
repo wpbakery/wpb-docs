@@ -158,7 +158,9 @@ WPBakery MCP access stops. Connected AI clients can no longer interact with the 
 
 ### Can WPBakery MCP manage everything in WordPress?
 
-No. It supports specific actions, including creating pages and posts, but the initial version does not integrate with the WordPress Capabilities API. Do not assume it can perform every WordPress administration task.
+No. WPBakery MCP supports specific actions. In addition to working with WPBakery layouts, it can manage supported WordPress content, such as posts, custom post types, categories, tags, custom fields, media information, and selected site settings. It can also use abilities provided by installed plugins and themes. For example, when WooCommerce is active, its available abilities may let your AI client create or update products.
+
+Site and user information abilities are read-only. Users, plugins, and themes cannot be managed through these abilities.
 
 ### Where is the developer technical documentation?
 
