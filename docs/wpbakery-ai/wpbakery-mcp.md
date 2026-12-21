@@ -96,6 +96,42 @@ Review generated custom elements separately in Custom elements.
 
 <iframe style={{maxWidth: '800px', width: '100%'}} height="450" src="https://www.youtube.com/embed/xV10BrKBoh0" title="WPBakery MCP" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
+## Manage WordPress content and abilities
+
+WPBakery MCP can work with WordPress content and use abilities provided by WordPress, plugins, and themes. This lets your AI client perform supported actions on your website in addition to editing WPBakery layouts.
+
+### Manage WordPress content
+
+You can ask your AI client to manage posts and supported custom post types, categories, tags, custom fields, and media information. It can also update site settings such as the site title, tagline, logo, site icon, and homepage.
+
+For example, you can ask:
+
+> Create a draft post titled “Spring Garden Ideas” in the Gardening category. Add the text below as the content and set the uploaded garden photo as the featured image.
+
+> Change the site tagline to “Thoughtful design for everyday living” and set the About page as the homepage.
+
+WPBakery MCP uploads are subject to WordPress upload restrictions. MCP does not accept HTML, JavaScript, SVG, or XML files, even if your website otherwise permits those formats.
+
+### Choose which WordPress abilities your AI client can use
+
+WordPress abilities are off by default. To manage them, go to **WPBakery Page Builder > WPBakery AI > MCP**, turn on **WordPress abilities**, then enable or disable the listed abilities individually.
+
+The abilities shown depend on your website’s installed plugins and themes. If your WooCommerce installation provides compatible product-management abilities and you enable them, your AI client can use the supported actions to create or update products.
+
+The **Access** column shows the access level each ability has. Which abilities your AI client can use also depends on the access level you granted when creating its MCP connection. Abilities marked **Read-only** can retrieve information but cannot change it. Site information and user information abilities are read-only; user information can be retrieved, but users cannot be managed. Abilities marked Full access can make changes and are available only when the AI client’s connection has Full access.
+
+Abilities for managing plugins or themes are not available.
+
+For example, you can ask your AI client:
+
+> Create a draft product called “Ceramic Planter” in the Home and Garden category, using the price and description below.
+
+> Update the description of the “Ceramic Planter” product.
+
+The actions your AI client can perform depend on the abilities enabled on the MCP screen, the access level granted to its connection, and the abilities provided by your installed plugins and themes.
+
+![WPBakery MCP screen showing enabled WordPress and WooCommerce abilities with their access levels](/img/screenshots/wpbakery-mcp-wordpress-abilities.png)
+
 ## Frequently asked questions
 
 ### What is MCP?
@@ -122,8 +158,28 @@ WPBakery MCP access stops. Connected AI clients can no longer interact with the 
 
 ### Can WPBakery MCP manage everything in WordPress?
 
-No. It supports specific actions, including creating pages and posts, but the initial version does not integrate with the WordPress Capabilities API. Do not assume it can perform every WordPress administration task.
+No. WPBakery MCP supports specific actions. In addition to working with WPBakery layouts, it can manage supported WordPress content, such as posts, custom post types, categories, tags, custom fields, media information, and selected site settings. It can also use abilities provided by installed plugins and themes. For example, when WooCommerce is active, its available abilities may let your AI client create or update products.
+
+Site and user information abilities are read-only. Users, plugins, and themes cannot be managed through these abilities.
 
 ### Where is the developer technical documentation?
 
 See the [WPBakery AI MCP developer documentation](/devs/wpbakery-ai/overview).
+
+### How can I control which WordPress abilities my AI client can use?
+
+Go to **WPBakery Page Builder > WPBakery AI > MCP** and turn on **WordPress abilities**. You can then enable or disable each listed ability. The **Access** column shows the access level an ability requires. The abilities your AI client can use also depend on the access level you granted when creating its MCP connection. Abilities marked **Read-only** can retrieve information but cannot change it. Abilities marked **Full access** require a connection with Full access and can make changes.
+
+Plugins such as WooCommerce may add abilities to the list. You can enable or disable those abilities individually. Abilities for managing users, plugins, or themes are not available.
+
+### Do I need to refresh MCP tools after updating the WPBakery AI plugin?
+
+It depends on how your AI client connects. ChatGPT keeps the tool list from when you added the app, so go to **Settings > Apps > WPBakery > Refresh** after updating the plugin. Until you refresh, ChatGPT may prompt you to refresh when you ask it to use a tool it does not have yet. The MCP screen shows an orange **Refresh required** label next to that client until you refresh.
+
+Claude and Cursor usually load the updated tools when you start a new chat or reconnect.
+
+If you run the MCP connection locally, upload the updated WPBakery AI plugin ZIP through your WordPress dashboard. The tools re-sync automatically after you replace the plugin version.
+
+### Does WPBakery MCP use my WPBakery AI credits?
+
+No. WPBakery MCP does not use your WPBakery AI Assistant credits. Your connected AI client handles the AI processing and its own usage limits or charges may apply.
