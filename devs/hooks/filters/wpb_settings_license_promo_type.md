@@ -13,7 +13,9 @@ Use this to hide the promotion entirely, or to override which promotion is shown
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `$type` | string | Promotion type. `'license'` when no license is activated, `'support-plus'` when a license is active but Support Plus is not, `''` to show no promotion. |
+| `$type` | string | Promotion type. `'license'` when no license is activated, `'support-plus'` when a license is active but Support Plus is not, `''` to show no promotion. It is already `''` when Support Plus is active or the current user can't access the License tab. |
+
+Any value other than `'license'` or `'support-plus'` is treated as `''`, so no promotion is shown.
 
 ## Usage
 
