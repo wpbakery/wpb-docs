@@ -25,10 +25,6 @@ You can display all matching items at once or choose a loading style such as Loa
 Watch the tutorial to see how to add and configure Post Grid and Masonry Post Grid elements, choose templates, and adjust their settings.
 
 <div style={{textAlign: 'center'}}>
-  <iframe style={{maxWidth: '700px', width: '100%'}} height="450" src="https://www.youtube.com/embed/cqbuUURNTZc?feature=oembed&modestbranding=1&showinfo=0&rel=0" title="How to add post or media grid" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-</div>
-
-<div style={{textAlign: 'center'}}>
   <iframe style={{maxWidth: '800px', width: '100%'}} height="450" src="https://www.youtube.com/embed/7YENUR1o5s4?feature=oembed&modestbranding=1&showinfo=0&rel=0" title="How to Use Post Grid and Masonry Post Grid element in WPBakery Page Builder" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
 
@@ -36,7 +32,7 @@ Watch the tutorial to see how to add and configure Post Grid and Masonry Post Gr
 
 Use the Media Grid or Masonry Media Grid element to create a gallery from images in your WordPress Media Library. Select the images, choose a template, and set how many items appear in each row. You can display between one and six items per row and adjust the gap and loading animation.
 
-Choose a display style to control how the images load. Depending on the style, you can set the number of items per page and adjust related controls. Use Design Options to adjust spacing, borders and backgrounds.
+Choose a display style to control how the images load. Depending on the style, you can set the number of items per page and adjust related controls. Use [Design Options](/docs/building-with-wpbakery/element-design-options) to adjust spacing, borders and backgrounds.
 
 Watch the tutorial to see how to add images, choose templates, and configure Media Grid and Masonry Media Grid elements.
 
