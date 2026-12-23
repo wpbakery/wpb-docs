@@ -1,36 +1,51 @@
 ---
 id: templates
-title: Templates
+title: WPBakery Templates
+description: Learn how to save and reuse WPBakery templates, including page layouts, rows and sections and manage shared content with Templatera.
+keywords: [WPBakery templates]
 sidebar_label: Templates
 sidebar_position: 3
 hide_table_of_contents: true
 ---
 
-Templates allow you to save predefined sets of elements as a template and then reuse it when you'll need it next time. By using templates you will be able to save tons of time in case you need to create a specific layout on and on – all you have to do is create your layout and save it, after that, you will be able to reuse it whenever you need it.
+WPBakery Page Builder templates let you save predefined page layouts, rows and sections for reuse on your WordPress website. Use them for pages with a shared structure or content sections you need regularly.
 
-## Working with Templates
+## Save a page as a template
 
-Using templates can dramatically improve page creation process, especially when your pages share the same structure. That way you don't need to repeat the same process over and over again. *Templates* allow you to save predefined sets of elements as a template and then reuse it when you'll need it next time.
+1. Open the page in the WPBakery Page Builder editor.
+2. Click **Templates** in the editor toolbar.
+3. Select **Save current page as a Template**.
+4. Enter a descriptive name and save the template.
+
+Your saved layout will appear under **My Templates**.
 
 <div style={{textAlign: 'center'}}>
   <iframe style={{maxWidth: '700px', width: '100%'}} height="450" src="https://www.youtube.com/embed/nOTxMQ1ctrU?feature=oembed&modestbranding=1&showinfo=0&rel=0" title="How to Use Templates in WPBakery Page Builder" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
 
-### Templates menu
+## Add a saved template to a page
 
-Clicking `Templates` button in WPBakery Page Builder Editor will open panel with a list of available templates and input field where you can enter a name for your new template.
+1. Open the page where you want to use the template.
+2. Click **Templates** and open **My Templates**.
+3. Select the template you want to insert.
 
-1. **Save current page as a Template** – allows you to save current page structure as a template. Template name should be entered in the prompt window.
-2. **Load Templates**, list of existing templates. When you want one of your existing templates to be appended to the current page, simply click that template's title. To delete template click recycle bin icon next to the template's title.
+WPBakery adds the template to the current page without replacing existing content. You can then edit its elements to suit the page.
 
-## ***Since 5.0*** Save Rows and Sections as Templates
+To delete a saved template, click the **trash icon** next to its name.
 
-You can save separate rows and sections as templates directly from your post layout.
+## Save rows and sections as templates
 
-![Save row or section as template](/img/elements/row-section-save-as-template-1.png)
+You can save an individual row or section without saving the entire page:
 
-To save row or section as a template, open row or section param window and select settings menu on the top right corner. Click **'Save as template'** and name your new template. The template will appear under Templates window **'My Templates'**.
+1. Open the row or section settings.
+2. Open the settings menu in the top-right corner.
+3. Select **Save as template**.
+4. Enter a name and save.
 
-## Templatera Add-on
+The template will appear under **My Templates**, ready to insert into another page.
 
-To take full advantage of template system, we suggest checking awesome [Templatera addon for WPBakery Page Builder](http://go.wpbakery.com/templatera-buy-nr). Templatera is template system on steroids. It allows you to place pre-built templates as independent blocks on your pages. When you modify your template, all pages that use "Templatera" block will be populated with new content automatically. Awesome!
+## Reuse content with Templatera
+
+Standard templates give you a reusable starting point. After inserting a template, you edit that copy independently on each page.
+
+To take full advantage of the template system, we suggest checking the [Templatera add-on](/docs/add-ons/templatera), which lets you manage shared content centrally. Simply insert a template using the **Templatera** element, then update the original template whenever you need to change it, and every Templatera element using that template will reflect the changes.
