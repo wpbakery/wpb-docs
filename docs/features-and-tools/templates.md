@@ -14,10 +14,10 @@ WPBakery Page Builder templates let you save predefined page layouts, rows and s
 
 1. Open the page in the WPBakery Page Builder editor.
 2. Click **Templates** in the editor toolbar.
-3. Select **Save current page as a Template**.
-4. Enter a descriptive name and save the template.
+3. In the Templates window, under **Save layout as a template**, enter a name in the **Enter name of your template** field.
+4. Click **Save template**.
 
-Your saved layout will appear under **My Templates**.
+The saved template will appear as a card under **My templates**.
 
 <div style={{textAlign: 'center'}}>
   <iframe style={{maxWidth: '700px', width: '100%'}} height="450" src="https://www.youtube.com/embed/nOTxMQ1ctrU?feature=oembed&modestbranding=1&showinfo=0&rel=0" title="How to Use Templates in WPBakery Page Builder" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
@@ -26,23 +26,23 @@ Your saved layout will appear under **My Templates**.
 ## Add a saved template to a page
 
 1. Open the page where you want to use the template.
-2. Click **Templates** and open **My Templates**.
-3. Select the template you want to insert.
+2. Click **Templates**.
+3. Hover over the template card and click the plus icon (**Add template**).
 
 WPBakery adds the template to the current page without replacing existing content. You can then edit its elements to suit the page.
 
-To delete a saved template, click the **trash icon** next to its name.
+To delete a saved template, hover over its card and click the **trash icon**.
 
 ## Save rows and sections as templates
 
 You can save an individual row or section without saving the entire page:
 
-1. Open the row or section settings.
-2. Open the settings menu in the top-right corner.
+1. Edit the row or section.
+2. Click the **element settings** menu in the top-right corner.
 3. Select **Save as template**.
-4. Enter a name and save.
+4. Under **Save template**, enter a name and click **Save**.
 
-The template will appear under **My Templates**, ready to insert into another page.
+The template will appear under **My templates**, ready to insert into another page.
 
 ## Reuse content with Templatera
 
