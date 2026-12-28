@@ -1,46 +1,30 @@
 ---
 id: image-filters
-title: Image filters
+title: WPBakery Image Filters
+description: Learn how to apply WPBakery image filters to Media Library images, including individual images, gallery images and background images.
+keywords: [WPBakery image filters]
 sidebar_label: Image filters
 sidebar_position: 10
 hide_table_of_contents: true
 ---
 
-Starting from WPBakery Page Builder version 4.6 it is possible to add a filter to image elements within WPBakery Page Builder adapted Media Library. There are currently 20+ image filters available for use in any WPBakery Page Builder element which uses Media Library as a source for image display.
+WPBakery image filters let you change the appearance of images selected through the Media Library, including individual images, gallery images and background images.
 
-**Note:** Image Filters do not replace original image instead of making duplication of the original image and applying a filter to it.
+You can use filters with:
 
-## Adding Image Filter
+- Single Image elements
+- Image gallery images
+- Background images selected through Design Options
 
-<div style={{display: 'flex', gap: '20px', alignItems: 'flex-start'}}>
-<div style={{flex: 1}}>
+Applying a filter creates a separate image with the selected effect and leaves the original unchanged.
 
-In order to insert image filter:
-
-1) Access Media Library through WPBakery Page Builder element which has image selection parameter available
-
-2) Choose existing image or upload new
-
-3) With the image selected choose Image Filter you want to apply in "Attachment Details" section of Media Library (See screenshot)
-
-4) Add image by clicking "Set Image" button
-
-**Note:** Large images may take time for filters to be applied
-
-</div>
-<div style={{flex: 1}}>
-
-![Image Filter Screenshot](/img/screenshots/Image_Filter_Screenshot.png)
-
-</div>
+<div style={{display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '20px', alignItems: 'flex-start'}}>
+  <img src="/img/screenshots/image-filter-options.png" alt="Image filter options in the Media Library" style={{width: '280px', maxWidth: '100%'}} />
+  <img src="/img/screenshots/image-filter-set-image.png" alt="A filtered image selected in the Media Library" style={{width: '280px', maxWidth: '100%'}} />
 </div>
 
-## Image Filter Adding – Video Tutorial
+Large images may take longer to process. If a filter fails to apply, see the [image filter troubleshooting guide](/docs/faq/when-adding-image-filter-i-receive-error-error-while-applying-filter-to-the-image-check-your-server-and-memory-settings).
 
-In the video below you can see how you can quickly add Image Filters to your WordPress page by applying a filter to Single Image.
+For instructions and a video demonstration, see [How to add image filters in WPBakery Page Builder](/docs/tutorials/how-to-add-image-filters).
 
-<div style={{textAlign: 'center'}}>
-  <iframe style={{maxWidth: '700px', width: '100%'}} height="450" src="https://www.youtube.com/embed/MaZUdjxTBXE?feature=oembed&modestbranding=1&showinfo=0&rel=0" title="Image Filter Adding" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-</div>
-
-Available since version 4.6.
+<p>Available since version 4.6.</p>
