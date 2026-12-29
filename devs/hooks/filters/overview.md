@@ -214,6 +214,9 @@ function your_custom_function($value, $additional_params) {
 | [`wpb_custom_onclick_elements`](/devs/hooks/filters/wpb_custom_onclick_elements) | Filters the list of element shortcode tags that can output custom onclick JavaScript. |
 | [`wpb_design_options_default_value`](/devs/hooks/filters/wpb_design_options_default_value) | Filters the default Design Options values of an element, shown as placeholders in its Design Options tab in the editor. |
 | [`wpb_design_options_subsections`](/devs/hooks/filters/wpb_design_options_subsections) | Filters the sub-sections listed under Design settings in the WPBakery admin navigation. |
+| [`wpb_design_settings_css_file`](/devs/hooks/filters/wpb_design_settings_css_file) | Filters the filename of the custom stylesheet that WPBakery enqueues on the front end. |
+| [`wpb_design_settings_layout_css`](/devs/hooks/filters/wpb_design_settings_layout_css) | Filters the compiled CSS before WPBakery writes it to the layout stylesheet. |
+| [`wpb_design_settings_use_custom_css`](/devs/hooks/filters/wpb_design_settings_use_custom_css) | Filters whether WPBakery enqueues its custom layout stylesheet on the front end. |
 | [`wpb_disable_local_fonts`](/devs/hooks/filters/wpb_disable_local_fonts) | Filters whether to disable the local Google Fonts feature. |
 | [`wpb_download_all_google_fonts`](/devs/hooks/filters/wpb_download_all_google_fonts) | Filters whether to download all Google Fonts for local hosting instead of only the fonts used on the site. |
 | [`wpb_edit_element_additional_settings_menu_titles`](/devs/hooks/filters/wpb_edit_element_additional_settings_menu_titles) | Filters the labels used for the items in the "additional settings" menu of the edit element modal. |
