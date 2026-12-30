@@ -19,8 +19,8 @@ You can use filters with:
 Applying a filter creates a separate image with the selected effect and leaves the original unchanged.
 
 <div style={{display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '20px', alignItems: 'flex-start'}}>
-  <img src="/img/screenshots/image-filter-options.png" alt="Image filter options in the Media Library" style={{width: '280px', maxWidth: '100%'}} />
-  <img src="/img/screenshots/image-filter-set-image.png" alt="A filtered image selected in the Media Library" style={{width: '280px', maxWidth: '100%'}} />
+  <img src="/img/screenshots/image-filter.jpg" alt="Image filter options in the Media Library" style={{width: '280px', maxWidth: '100%'}} />
+  <img src="/img/screenshots/image-filter-set-image.jpg" alt="A filtered image selected in the Media Library" style={{width: '280px', maxWidth: '100%'}} />
 </div>
 
 Large images may take longer to process. If a filter fails to apply, see the [image filter troubleshooting guide](/docs/faq/when-adding-image-filter-i-receive-error-error-while-applying-filter-to-the-image-check-your-server-and-memory-settings).
